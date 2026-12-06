@@ -1,0 +1,427 @@
+{
+ "riscuri": {
+  "h": {
+   "ro": "Dezinformarea și conflictele armate conduc topul riscurilor pe 10 ani",
+   "en": "Disinformation and armed conflict top the 10-year risk ranking"
+  },
+  "intensitate": {
+   "scurt": "2024-01",
+   "lung": "2024-02",
+   "scala": [
+    1,
+    10
+   ],
+   "items": [
+    {
+     "en": "Inflation",
+     "ro": "Inflația",
+     "s": 6.1,
+     "l": 6.7
+    },
+    {
+     "en": "Economic downturn",
+     "ro": "Declin economic",
+     "s": 6.6,
+     "l": 6.8
+    },
+    {
+     "en": "Energy crisis",
+     "ro": "Criză energetică",
+     "s": 5.0,
+     "l": 4.6
+    },
+    {
+     "en": "Disrupted supply chains",
+     "ro": "Lanțuri de aprovizionare întrerupte",
+     "s": 5.5,
+     "l": 5.4
+    },
+    {
+     "en": "Public debt distress",
+     "ro": "Sustenabilitatea datoriei publice",
+     "s": 6.2,
+     "l": 6.9
+    },
+    {
+     "en": "Labor shortages",
+     "ro": "Lipsa forței de muncă",
+     "s": 5.5,
+     "l": 7.0
+    },
+    {
+     "en": "FX rate volatility",
+     "ro": "Volatilitatea cursului de schimb",
+     "s": 4.1,
+     "l": 3.6
+    },
+    {
+     "en": "Interest rates volatility",
+     "ro": "Volatilitatea ratelor de dobândă",
+     "s": 4.6,
+     "l": 4.9
+    },
+    {
+     "en": "Interstate armed conflicts",
+     "ro": "Conflicte armate între state",
+     "s": 6.9,
+     "l": 7.6
+    },
+    {
+     "en": "Attacks on critical infrastructure",
+     "ro": "Atacuri asupra infrastructurii critice",
+     "s": 6.0,
+     "l": 7.0
+    },
+    {
+     "en": "Migration",
+     "ro": "Migrația",
+     "s": 5.0,
+     "l": 5.7
+    },
+    {
+     "en": "AI-generated misinformation/disinformation",
+     "ro": "Dezinformare generată de IA",
+     "s": 6.3,
+     "l": 7.5
+    },
+    {
+     "en": "Adverse outcomes of AI technologies",
+     "ro": "Efecte adverse ale tehnologiilor IA",
+     "s": 5.2,
+     "l": 6.4
+    },
+    {
+     "en": "Cyber attacks",
+     "ro": "Atacuri cibernetice",
+     "s": 6.4,
+     "l": 7.4
+    },
+    {
+     "en": "Misinformation/disinformation",
+     "ro": "Dezinformare",
+     "s": 6.9,
+     "l": 8.1
+    },
+    {
+     "en": "Extreme weather",
+     "ro": "Clima extremă",
+     "s": 4.9,
+     "l": 6.3
+    },
+    {
+     "en": "Pollution",
+     "ro": "Poluarea",
+     "s": 4.7,
+     "l": 6.5
+    },
+    {
+     "en": "Critical changes to Earth systems",
+     "ro": "Modificări critice ale sistemelor Pământului",
+     "s": 3.4,
+     "l": 5.0
+    },
+    {
+     "en": "Biodiversity loss and ecosystem collapse",
+     "ro": "Pierderea biodiversității și colapsul ecosistemelor",
+     "s": 3.2,
+     "l": 4.8
+    },
+    {
+     "en": "Natural resources collapse",
+     "ro": "Colapsul resurselor naturale",
+     "s": 3.1,
+     "l": 4.4
+    }
+   ]
+  },
+  "top": {
+   "luna": "2024-10",
+   "an": 2025,
+   "items": [
+    {
+     "en": "Changes in fiscal policy",
+     "ro": "Modificări în politica fiscală",
+     "p": 83
+    },
+    {
+     "en": "Recession (economic downturn)",
+     "ro": "Recesiune (declin economic)",
+     "p": 78
+    },
+    {
+     "en": "Misinformation/disinformation",
+     "ro": "Dezinformare",
+     "p": 56
+    },
+    {
+     "en": "Public debt distress",
+     "ro": "Sustenabilitatea datoriei publice",
+     "p": 56
+    },
+    {
+     "en": "Interstate armed conflicts",
+     "ro": "Conflicte armate între state",
+     "p": 50
+    },
+    {
+     "en": "Inflation",
+     "ro": "Inflația",
+     "p": 33
+    },
+    {
+     "en": "Labor shortages",
+     "ro": "Lipsa forței de muncă",
+     "p": 28
+    },
+    {
+     "en": "Cyber attacks",
+     "ro": "Atacuri cibernetice",
+     "p": 22
+    },
+    {
+     "en": "Energy crisis",
+     "ro": "Criză energetică",
+     "p": 11
+    },
+    {
+     "en": "Extreme weather",
+     "ro": "Clima extremă",
+     "p": 11
+    },
+    {
+     "en": "Interest rates volatility",
+     "ro": "Volatilitatea ratelor de dobândă",
+     "p": 6
+    },
+    {
+     "en": "Disrupted supply chains",
+     "ro": "Lanțuri de aprovizionare întrerupte",
+     "p": 6
+    },
+    {
+     "en": "Attacks on critical infrastructure",
+     "ro": "Atacuri asupra infrastructurii critice",
+     "p": 6
+    },
+    {
+     "en": "Adverse outcomes of AI technologies",
+     "ro": "Efecte adverse ale tehnologiilor IA",
+     "p": 6
+    },
+    {
+     "en": "FX rate volatility",
+     "ro": "Volatilitatea cursului de schimb",
+     "p": 0
+    }
+   ]
+  }
+ },
+ "outlook": [
+  {
+   "ed": "FY2027",
+   "data": "2026-10-05",
+   "url": "https://drive.google.com/file/d/199Y7dOz4AxvPhmkBtAIM7b5nE-prfutP/view",
+   "ro": [
+    "Mediul economic rămâne dificil: o creștere de 0–0,5% în 2027, cu riscuri în jos, în funcție de detensionarea situației politice și de ratinguri.",
+    "Dezinflația continuă, către 4–5%.",
+    "Politica fiscală rămâne restrictivă, cu un deficit bugetar în jur de 6% din PIB (±0,5 pp).",
+    "Calitatea creșterii depinde de trecerea de la PNRR la fondurile de coeziune și de efectul investițiilor publice asupra celor private.",
+    "Riscuri principale: blocajul politic, derapajele fiscale, cererea externă slabă, șocurile de preț la energie, absorbția lentă a fondurilor UE și presiunea pe leu și pe prima de risc suverană."
+   ],
+   "en": [
+    "The economic environment remains challenging: 0–0.5% growth in 2027, with downside risks depending on political de-escalation and credit ratings.",
+    "Disinflation continues, towards 4–5%.",
+    "Fiscal policy stays restrictive, with a budget deficit of about 6% of GDP (±0.5 pp).",
+    "Growth quality depends on the shift from the RRF to cohesion funds and on whether public investment crowds in private investment.",
+    "Main risks: political gridlock, fiscal slippage, weak foreign demand, energy-price shocks, slow EU-fund absorption and pressure on the leu and the sovereign risk premium."
+   ],
+   "cifre": {
+    "gdp": [
+     "0–0,5% în 2027 (consensul prognozelor: 1,8–2,5%)",
+     "0–0.5% in 2027 (consensus: 1.8–2.5%)"
+    ],
+    "inf": [
+     "4–5% în medie, în jur de 4% la final de 2027",
+     "4–5% on average, about 4% at end-2027"
+    ],
+    "rate": [
+     "5,0–5,5% la final de 2027",
+     "5.0–5.5% at end-2027"
+    ],
+    "fx": [
+     "5,4–5,5 la final de 2027",
+     "5.4–5.5 at end-2027"
+    ],
+    "def": [
+     "în jur de 6% din PIB în 2027 (±0,5 pp)",
+     "about 6% of GDP in 2027 (±0.5 pp)"
+    ]
+   },
+   "h": {
+    "ro": "Outlook FY2027: o redresare ușoară, cu o creștere de 0–0,5% și dezinflație către 4–5%",
+    "en": "FY2027 Outlook: a slight recovery, with 0–0.5% growth and disinflation towards 4–5%"
+   }
+  },
+  {
+   "ed": "FY2026",
+   "data": "2025-10-07",
+   "url": "https://drive.google.com/file/d/1eO6eeQ2JeP1HC4kePjEJz59g2K_EJB1v/view",
+   "ro": [
+    "Un an dificil, cu îngrijorări majore privind riscul politic și ajustarea deficitului bugetar.",
+    "PIB-ul crește cu 0–0,5% în 2026; accesarea fondurilor europene este cheia reluării creșterii din 2027.",
+    "Inflația rămâne ridicată, pe fondul unor noi majorări de taxe și al deficitelor mari.",
+    "Leul își reia deprecierea graduală, în contextul inflației ridicate și al dezechilibrelor economice.",
+    "Politica fiscală se înăsprește prin taxe mai mari și represiune financiară, cu efecte negative asupra cererii."
+   ],
+   "en": [
+    "A difficult year ahead, with major concerns about political risk and the adjustment of the budget deficit.",
+    "GDP grows by 0–0.5% in 2026; access to EU funds is key to resuming growth from 2027.",
+    "Inflation stays elevated amid further tax increases and large deficits.",
+    "The leu resumes its gradual depreciation, given high inflation and large economic imbalances.",
+    "Fiscal policy tightens through higher taxes and financial repression, weighing on demand."
+   ],
+   "cifre": {
+    "gdp": [
+     "0–0,5% în 2026; în jur de 0% în 2025",
+     "0–0.5% in 2026; about 0% in 2025"
+    ],
+    "inf": [
+     "6–7% la final de 2026",
+     "6–7% at end-2026"
+    ],
+    "rate": [
+     "neschimbată în S1 2026; posibilă reducere de 25–50 pb în S2",
+     "on hold in H1 2026; a 25–50 bp cut possible in H2"
+    ],
+    "fx": [
+     "5,15–5,20 în 2026",
+     "5.15–5.20 in 2026"
+    ],
+    "def": [
+     "2025: greu de coborât sub 8% din PIB",
+     "2025: unlikely to fall below 8% of GDP"
+    ]
+   }
+  },
+  {
+   "ed": "FY2025",
+   "data": "2024-10-07",
+   "url": "https://drive.google.com/file/d/1Ebzvsnyzfj46hlaRI223Xh_CLtKCYxAc/view",
+   "ro": [
+    "Un an complex, cu îngrijorări majore privind deficitul bugetar și ajustările de politică fiscală așteptate.",
+    "Creșterea PIB își va continua, probabil, decelerarea.",
+    "Slăbiciunile structurale se adâncesc: deficitul comercial, competitivitatea, inovarea și participarea pe piața muncii.",
+    "Cursul EUR/RON rămâne relativ stabil, în jur de 5 lei, cu riscuri de depreciere.",
+    "Inflația continuă să scadă, cu posibile salturi din majorarea taxelor indirecte."
+   ],
+   "en": [
+    "A complex year ahead, amid major concerns about the budget deficit and the expected fiscal-policy adjustments.",
+    "GDP growth is likely to keep decelerating.",
+    "Structural weaknesses deepen: the trade deficit, competitiveness, innovation and labour-force participation.",
+    "EUR/RON stays relatively stable around 5, with upside risks.",
+    "Inflation keeps slowing, with possible spikes from higher indirect taxes."
+   ],
+   "cifre": {
+    "gdp": [
+     "în jur de 1,5% în 2025 (sub CE, BERD și FMI); 1,5–1,7% în 2024",
+     "about 1.5% in 2025 (below the EC, EBRD and IMF); 1.5–1.7% in 2024"
+    ],
+    "inf": [
+     "4–5% la final de 2025; în jur de 4,5% la final de 2024",
+     "4–5% at end-2025; about 4.5% at end-2024"
+    ],
+    "rate": [
+     "6,25% la final de 2024; 5–5,25% la final de 2025, după anticipațiile membrilor",
+     "6.25% at end-2024; 5–5.25% at end-2025, per members’ expectations"
+    ],
+    "fx": [
+     "în jur de 5,0 în 2025, cu riscuri de depreciere",
+     "around 5.0 in 2025, with upside risks"
+    ],
+    "def": [
+     "2024: în jur de 7,3% din PIB; majorări semnificative de taxe în 2025",
+     "2024: about 7.3% of GDP; significant tax increases in 2025"
+    ]
+   }
+  }
+ ],
+ "bilant": {
+  "sursa": "FY2027",
+  "editia": "FY2026",
+  "luna": "2026-09",
+  "items": [
+   {
+    "ro": [
+     "Creșterea PIB în jur de 0–0,5% în 2026, cu riscuri în jos",
+     "S1 2026: −0,7% an/an (serie brută), −1,6% ajustat sezonier (INS); prognozele pentru tot anul: între −0,7% și −0,2%",
+     "Direcția corectă; riscul de scădere s-a materializat"
+    ],
+    "en": [
+     "Real GDP growth around 0–0.5% in 2026, risks to the downside",
+     "H1 2026: −0.7% y/y unadjusted, −1.6% SA (INS); full-year forecasts between −0.7% and −0.2%",
+     "Direction right; the downside risk materialised"
+    ]
+   },
+   {
+    "ro": [
+     "Inflația la final de 2026 în intervalul 6–7%",
+     "6,2% în august 2026 (INS); proiecția BNR pentru final de 2026: 6,1%",
+     "Pe traiectorie"
+    ],
+    "en": [
+     "End-2026 inflation in a 6–7% range",
+     "6.2% in August 2026 (INS); NBR end-2026 projection: 6.1%",
+     "On track"
+    ]
+   },
+   {
+    "ro": [
+     "Dobânda de politică monetară neschimbată în S1 2026; posibilă reducere de 25–50 pb în S2",
+     "6,50%, neschimbată; prima reducere este așteptată acum la începutul lui 2027",
+     "Relaxare întârziată de șocul energetic și de criza politică"
+    ],
+    "en": [
+     "Policy rate on hold through H1 2026; a 25–50 bp cut possible in H2",
+     "6.50%, unchanged; the first cut is now expected in early 2027",
+     "Easing delayed by the energy shock and the political crisis"
+    ]
+   },
+   {
+    "ro": [
+     "EUR/RON 5,15–5,20 în 2026; depreciere mai mare dacă se materializează riscul politic",
+     "5,278 la 24 septembrie 2026 (BCE); depreciere în treaptă între 30 aprilie și 7 mai 2026, la căderea coaliției",
+     "Scenariul advers s-a materializat parțial"
+    ],
+    "en": [
+     "EUR/RON 5.15–5.20 in 2026; more depreciation if political risk materialises",
+     "5.278 on 24 September 2026 (ECB); step depreciation between 30 April and 7 May 2026 as the coalition collapsed",
+     "Adverse scenario partly materialised"
+    ]
+   },
+   {
+    "ro": [
+     "Deficitul bugetar din 2025 greu de coborât sub 8% din PIB",
+     "7,9% din PIB în 2025 (Eurostat, SEC 2010)",
+     "Ușor mai bine decât estimarea"
+    ],
+    "en": [
+     "2025 budget deficit unlikely to fall below 8% of GDP",
+     "7.9% of GDP in 2025 (Eurostat, ESA 2010)",
+     "Marginally better than the call"
+    ]
+   },
+   {
+    "ro": [
+     "Pierderea ratingului „investment grade”: risc relevant, dar nu scenariul de bază",
+     "S&P BBB−, Moody’s Baa3 și Fitch BBB− menținute, toate cu perspectivă negativă",
+     "Riscul rămâne de actualitate"
+    ],
+    "en": [
+     "Loss of investment grade: a relevant risk, not the base case",
+     "S&P BBB−, Moody’s Baa3 and Fitch BBB− retained, all with negative outlooks",
+     "Risk still live"
+    ]
+   }
+  ]
+ }
+}
