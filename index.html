@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Indicatorul de Încredere Macroeconomică</title>
-<meta name="description" content="Indicatorul de Încredere Macroeconomică al Asociației CFA România: rezultatele lunare din mai 2011, componentele, soldurile întrebărilor și anticipațiile analiștilor financiari, plus riscurile, aderarea la zona euro, Macroeconomic Outlook și sondajele Forecast Dinner.">
+<meta name="claude:search" content="Public results page of CFA Society Romania's monthly Macroeconomic Confidence Index, in Romanian and English. Charts and tables show the index since 2011, the survey answers and the expectations for the exchange rate, inflation and interest rates; separate pages cover risks, euro adoption, the Macroeconomic Outlook and the Forecast Dinner votes, and an archive opens each month's press release and report as PDF. White page with a navy masthead and blue, teal and amber charts, like a sentiment survey bulletin.">
+<meta name="description" content="Indicatorul de Încredere Macroeconomică al Asociației CFA România: rezultatele lunare din mai 2011, componentele, soldurile întrebărilor și anticipațiile analiștilor financiari, plus riscurile, aderarea la zona euro, Macroeconomic Outlook, sondajele Forecast Dinner și arhiva comunicatelor de presă.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&family=Gelasio:wght@400;600&display=swap">
@@ -73,6 +74,7 @@ button:focus-visible,a:focus-visible,svg:focus-visible{outline:3px solid var(--b
       <a href="#euro" data-v="euro"><span lang="ro">Zona euro</span><span lang="en">Euro area</span></a>
       <a href="#outlook" data-v="outlook">Outlook</a>
       <a href="#forecast" data-v="forecast">Forecast Dinner</a>
+      <a href="#arhiva" data-v="arhiva" hidden><span lang="ro">Arhivă</span><span lang="en">Archive</span></a>
     </nav>
   </div>
 </header>
@@ -87,7 +89,7 @@ button:focus-visible,a:focus-visible,svg:focus-visible{outline:3px solid var(--b
 <main>
 <style>
 .top{padding-top:clamp(22px,3vw,40px)}
-.lu{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);grid-template-areas:"h f" "p f" "c c" "g g" "s s";column-gap:clamp(20px,4vw,56px)}
+.lu{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);grid-template-areas:"h f" "p f" "c c" "g g" "d d" "s s";column-gap:clamp(20px,4vw,56px)}
 .lu h1{grid-area:h;align-self:end}
 .lu .lead{grid-area:p;margin-bottom:18px}
 .hf{grid-area:f;align-self:end;border-left:1px solid var(--rule);padding:0 0 18px clamp(16px,2.5vw,32px);font-family:var(--sans)}
@@ -143,7 +145,16 @@ svg .lab,svg .refl{fill:var(--ink);font-weight:700}
 .tip .r strong{white-space:nowrap}
 .stats{grid-area:s;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border-top:1px solid var(--rule);padding-top:12px;margin-top:6px;font:14px/1.3 var(--sans);color:var(--mute)}
 .stats b{display:block;font:700 22px/1.15 var(--sans);color:var(--ink)}
-@media (max-width:760px){.lu{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "g" "c" "f" "p" "s"}.lu h1{margin-bottom:10px}.hf{border-left:0;border-top:1px solid var(--rule);padding:16px 0 0}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.lu{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "g" "d" "c" "f" "p" "s"}.lu h1{margin-bottom:10px}.hf{border-left:0;border-top:1px solid var(--rule);padding:16px 0 0}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.docs{grid-area:d;display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;margin:2px 0 8px;font:15px/1.3 var(--sans)}
+.docs .fl{margin-left:0;display:inline;padding:6px 0}
+#fh.pk .hit{cursor:pointer}
+svg:focus:not(:focus-visible){outline:none}
+@media (max-width:600px){.docs{gap:0 16px}.docs>b,.docs .fl{flex-basis:100%}.docs .lx{display:none}}
+.pdf{display:inline-flex;align-items:center;gap:7px;min-height:44px;font:700 15px/1.25 var(--sans);text-decoration:none}
+.pdf:hover{text-decoration:underline}
+.docs[hidden],.pdf[hidden]{display:none}
+.pdf i{flex:none;padding:0 5px;border:1px solid var(--rule);border-radius:4px;font:700 13px/1.4 var(--sans);color:var(--mute)}
 table{border-collapse:collapse;width:100%;font:15px/1.35 var(--sans)}
 th,td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
 th:first-child,td:first-child{text-align:left;white-space:normal}
@@ -166,6 +177,7 @@ thead th{font-size:13px;color:var(--mute);vertical-align:bottom;white-space:norm
     <div class="hf" id="hf"></div>
     <div class="ctl hc"><div class="seg" id="hr" role="group"></div><div class="keys" id="hk" role="group"></div></div>
     <div class="fig hero-fig" id="fh"><svg role="img"></svg><div class="tip" hidden></div></div>
+    <div class="docs" id="hdocs" aria-live="polite" hidden></div>
     <div class="stats" id="hstats"></div>
   </div>
   <div class="two">
@@ -448,7 +460,7 @@ thead th{font-size:13px;color:var(--mute);vertical-align:bottom;white-space:norm
 <section class="band top"><div class="wrap">
   <h1 class="vh" id="h2f"></h1>
   <p class="lead" id="flead"></p>
-  <div class="rkc"><span class="fl" id="fe-l"></span><div class="seg" id="fe" role="group"></div></div>
+  <div class="rkc"><span class="fl" id="fe-l"></span><div class="seg" id="fe" role="group"></div><a class="pdf" id="fpdf" hidden></a></div>
   <div class="legend fleg" id="fleg"></div>
   <p class="note" id="fnote"></p>
   <div id="fqs"></div>
@@ -460,6 +472,43 @@ thead th{font-size:13px;color:var(--mute);vertical-align:bottom;white-space:norm
   <p class="note" id="fbil-p"></p>
   <p class="note" id="fbil-d"></p>
   <p class="note" id="fbil-n"></p>
+</div></section>
+</div>
+
+<style>
+.seg a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--ink);font:700 15px var(--sans);text-decoration:none}
+.seg a[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:18px}
+.mo{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--rule);border-radius:10px;background:var(--bg);font-family:var(--sans)}
+.mo h3{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0;padding:8px 12px;background:var(--c,var(--dk));font-size:17px}
+.mo h3 span{font-weight:400}
+.mo h3 b{font-variant-numeric:tabular-nums}
+.mo .pdf{justify-content:space-between;padding:4px 12px}
+.mo .pdf+.pdf{border-top:1px solid var(--rule)}
+.mo .pdf:focus-visible{outline-offset:-3px}
+.mo .lx{display:none}
+.pdf.na{color:var(--mute);font-weight:400}
+.pdf.na:hover{text-decoration:none}
+#anote p{margin:0}
+#anote p+p{margin-top:6px}
+@media (max-width:1100px){.cal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:760px){.cal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.cal{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mo h3{padding:7px 10px;font-size:16px}.mo .pdf{padding:4px 10px}.seg a{padding:0 9px}}
+</style>
+<div id="v-arhiva" class="view" hidden>
+<section class="band top"><div class="wrap">
+  <h1 class="vh" id="h2h"></h1>
+  <p class="lead" id="alead"></p>
+  <div class="rkc"><span class="fl" id="ay-l"></span><nav class="seg" id="ay"></nav></div>
+  <div class="cal" id="acal" role="list"></div>
+  <div class="legend" id="aleg"></div>
+  <div class="note" id="anote"></div>
+</div></section>
+<section class="band alt" id="afd-w"><div class="wrap">
+  <h2 id="afd-t"></h2>
+  <p class="lead" id="afd-l"></p>
+  <div class="cal" id="afd" role="list"></div>
+  <p class="note" id="afd-n"></p>
 </div></section>
 </div>
 
@@ -513,6 +562,11 @@ thead th{font-size:13px;color:var(--mute);vertical-align:bottom;white-space:norm
 .data{max-width:820px}
 .data th:first-child,.data td:first-child{white-space:nowrap}
 .dctl{justify-content:flex-start;margin-top:16px}
+.data .pc{padding-block:0;white-space:nowrap}
+.pc a,.pc span{display:inline-block;min-width:30px;padding:8px 4px;text-align:center;font-weight:700;text-decoration:none}
+.pc a:hover{text-decoration:underline}
+.pc span{font-weight:400;color:var(--mute)}
+@media (max-width:600px){.data th,.data td{padding-inline:3px}.data th:first-child,.data td:first-child{padding-left:0}.data .pc{padding-inline:0}.data .ph{padding-right:4px}.data th:nth-child(3),.data th:nth-child(4),.data .ph{width:1px}.pc a,.pc span{min-width:0;padding:8px 4px}}
 .btn.ghost{background:transparent}
 .btn.pri{background:var(--navy);border-color:var(--navy);color:#fff}
 #dlmsg{font:15px var(--sans);color:var(--mute)}
@@ -522,6 +576,7 @@ thead th{font-size:13px;color:var(--mute);vertical-align:bottom;white-space:norm
   <p class="lead"><span lang="ro">Seria completă din mai 2011. Fișierul CSV conține și soldurile celor 15 întrebări și mediile anticipațiilor pentru curs, inflație, ROBOR și randamente; separatorul zecimal este punctul.</span><span lang="en">The full series since May 2011. The CSV file also holds the balances of all 15 questions and the average expectations for the exchange rate, inflation, ROBOR and yields; the decimal separator is a point.</span></p>
   <div class="ctl dctl"><button type="button" class="btn pri" id="dl"><span lang="ro">Descarcă CSV</span><span lang="en">Download CSV</span></button><button type="button" class="btn ghost" id="all"></button><span id="dlmsg" role="status"></span></div>
   <div class="scroll"><table class="num data" id="tdata"></table></div>
+  <p class="note" id="dnote" hidden></p>
 </div></section>
 </main>
 
@@ -606,8 +661,8 @@ const VARS = [
   {k: 'y10', e: 'y10e', q: 'y10e', d: 2, u: '%', ro: 'Randament la 10 ani', en: '10-year RON yield', sro: 'Randament 10 ani', sen: '10Y yield', aro: 'Randament 10 ani la final de lună', aen: '10Y yield, end of month'}
 ];
 const COL = {i: 'var(--blue)', c: 'var(--teal)', e: 'var(--amber)'};
-const st = {hr: 'all', hs: {i: true, c: false, e: false}, q: 0, xv: 0, xr: '5', all: false, rs: 'l', fe: null};
-let D = null, M = [], n = 0, LT = null, S = {}, B = [], TM = null;
+const st = {hr: 'all', hs: {i: true, c: false, e: false}, q: 0, xv: 0, xr: '5', all: false, rs: 'l', fe: null, dm: null, ay: null};
+let D = null, M = [], n = 0, LT = null, S = {}, B = [], TM = null, AR = null;
 
 /* ---------- chart engine ---------- */
 const FIG = {};
@@ -690,7 +745,7 @@ function bind(id) {
   svg.addEventListener('pointermove', e => hover(id, at(e)));
   svg.addEventListener('pointerdown', e => hover(id, at(e)));
   svg.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') unhover(id); });
-  svg.addEventListener('focus', () => hover(id, Math.floor(F.c.x1)));
+  svg.addEventListener('focus', () => { if (svg.matches(':focus-visible')) hover(id, Math.floor(F.c.x1)); });
   svg.addEventListener('blur', () => unhover(id));
   svg.addEventListener('keydown', e => {
     if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
@@ -813,9 +868,10 @@ function drawHero() {
     if (lo < x1 - 2) ann.push({i: lo, v: v[lo], t: `${f(v[lo])} · ${ms(M[lo].m)}`, pos: 'b', col: COL[vis[0]]});
     if (hi < x1 - 2) ann.push({i: hi, v: v[hi], t: `${f(v[hi])} · ${ms(M[hi].m)}`, pos: 'a', col: COL[vis[0]]});
   }
-  plot('fh', {x0, x1, y0: 0, y1: 100, yt: [0, 20, 40, 60, 80, 100], yf: v => f(v, 0), ref: 50, refl: '50', base: 50, fill: single,
+  $('#fh').classList.toggle('pk', !!AR);
+  plot('fh', {x0, x1, y0: 0, y1: 100, yt: [0, 20, 40, 60, 80, 100], yf: v => f(v, 0), ref: 50, refl: '50', base: 50, fill: single, vline: st.dm != null && st.dm >= x0 && st.dm < x1 ? st.dm : null,
     ss: vis.map(k => ({v: S[k], col: COL[k], w: k === 'i' ? 2.5 : 2})), ann, end: vis.map(k => ({i: x1, v: S[k][x1], t: f(S[k][x1]), col: COL[k]})), mAt: i => M[i].m,
-    aria: t(`Grafic: ${vis.map(k => NAME[k]).join(', ')}, ${ml(M[x0].m)} – ${ml(M[x1].m)}`, `Chart: ${vis.map(k => NAME[k]).join(', ')}, ${ml(M[x0].m)} – ${ml(M[x1].m)}`),
+    aria: t(`Grafic: ${vis.map(k => NAME[k]).join(', ')}, ${ml(M[x0].m)} – ${ml(M[x1].m)}`, `Chart: ${vis.map(k => NAME[k]).join(', ')}, ${ml(M[x0].m)} – ${ml(M[x1].m)}`) + (AR ? t('. Săgețile aleg luna, Enter îi arată documentele.', '. Arrow keys pick a month, Enter shows its documents.') : ''),
     tip: i => ({h: ml(M[i].m), rows: vis.map(k => ({col: COL[k], l: NAME[k], v: f(S[k][i])}))})});
 }
 
@@ -955,7 +1011,7 @@ function drawPath(kind, id, leg) {
 /* ---------- risks, euro area, outlooks ---------- */
 const fy = v => (v == null ? '–' : Number.isInteger(v) ? f(v, 0) : f(v, 1));
 const nb = s => String(s).replace(/(\d)–(\d)/g, '$1–\u2060$2').replace(/(\p{L})-(\p{L})/gu, '$1-\u2060$2');
-const AV = {riscuri: false, euro: false, outlook: false, forecast: false};
+const AV = {riscuri: false, euro: false, outlook: false, forecast: false, arhiva: false};
 const avail = (id, on) => {
   AV[id] = on;
   const a = document.querySelector(`.views a[data-v="${id}"]`); if (a) a.hidden = !on;
@@ -1169,6 +1225,9 @@ function renderForecast() {
     b.setAttribute('aria-pressed', String(e === E));
     b.title = t(`Ediția din ${ml(e.luna)}, cu prognoze pentru ${e.an}`, `${ml(e.luna)} edition, with forecasts for ${e.an}`);
   }
+  const dk = AR && (AR.forecast || []).find(x => x.an === E.an), fp = $('#fpdf');
+  fp.hidden = !dk;
+  if (dk) fp.replaceWith(Object.assign(document.createRange().createContextualFragment(deckA(dk, t('Prezentarea ediției', 'Slides of this edition'))).firstChild, {id: 'fpdf'}));
   const real = E.q.some(q => q.ri != null);
   $('#fleg').innerHTML = `<span><i class="fsw mx"></i>${esc(t('varianta cu cele mai multe voturi (consensul)', 'most-voted option (the consensus)'))}</span><span><i class="fsw"></i>${esc(t('celelalte variante', 'other options'))}</span>` + (real ? `<span><i class="ka"></i>${esc(t('ce s-a întâmplat', 'what actually happened'))}</span>` : '');
   $('#fnote').textContent = t('Procentele arată ponderea participanților care au ales fiecare variantă.', 'Shares are the percentage of participants who chose each option.') +
@@ -1189,6 +1248,72 @@ function renderForecast() {
   fdScore(F);
 }
 
+/* ---------- archive: the press release and report of each month, and the Forecast Dinner slides ---------- */
+/* arhiva.json lists what exists: size in KB by kind of document; a month in place of a size means that month's file covers this one too.
+   The PDFs are hosted on GitHub Pages only, so a copy of this page hosted elsewhere links to them there. */
+const AB = location.hostname.endsWith('.github.io') ? '' : 'https://adicodirlasu.github.io/Index/';
+const DK = [['ro', 'ro', 'ro'], ['ext', 'ro-extins', 'ro'], ['en', 'en', 'en']];
+const docsOf = m => {
+  const x = AR && AR.luni[m];
+  return x ? DK.filter(([k]) => x[k] != null).map(([k, sfx, lg]) => {
+    const src = typeof x[k] === 'string' ? x[k] : m, all = Object.keys(AR.luni).filter(z => z === src || AR.luni[z][k] === src);
+    return {k, lg, m, kb: AR.luni[src][k], span: all.length > 1 ? `${mn(all[0])}–\u2060${mn(all[all.length - 1])}` : '', url: `${AB}arhiva/${src.slice(0, 4)}/indicator-cfa-romania-${src}-${sfx}.pdf`};
+  }) : [];
+};
+const kbs = k => (k < 1000 ? `${k} KB` : `${f(k / 1024, 1)} MB`);
+const lang2 = lg => (lg === 'ro' ? t('în română', 'in Romanian') : t('în engleză', 'in English'));
+const pdfA = (url, lg, kb, aria, inner) => `<a class="pdf" href="${esc(url)}" target="_blank" rel="noopener" hreflang="${lg}" title="${esc(`PDF ${lang2(lg)}, ${kbs(kb)}`)}" aria-label="${esc(`${aria}, PDF ${lang2(lg)}, ${kbs(kb)}`)}">${inner}</a>`;
+const docA = d => {
+  const [a, b] = d.k === 'ro' ? (d.span ? [t('Comunicat ', 'Press release ') + d.span, ''] : [t('Comunicat', 'Press release'), t(' de presă', '')]) : d.k === 'ext' ? [t('Comunicat extins', 'Extended release'), ''] : [t('Raport', 'Report'), t(' lunar', '')];
+  return pdfA(d.url, d.lg, d.kb, `${a}${b}, ${ml(d.m)}`, `<span>${esc(a)}${b ? `<span class="lx">${esc(b)}</span>` : ''}</span><i aria-hidden="true">${d.lg.toUpperCase()}</i>`);
+};
+const deckA = (x, lab) => pdfA(AB + x.f, 'en', x.kb, t(`${lab}, Forecast Dinner, ${ml(x.luna)}, ${x.pag}${de(x.pag)} pagini`, `${lab}, Forecast Dinner, ${ml(x.luna)}, ${x.pag} pages`), `<span>${esc(lab)}</span><i aria-hidden="true">EN</i>`);
+/* under the main chart: the documents of the month picked in it, or of the latest month that has them */
+function renderDocs() {
+  let i = st.dm == null ? n - 1 : st.dm;
+  if (st.dm == null) while (i >= 0 && !docsOf(M[i].m).length) i--;
+  const el = $('#hdocs');
+  el.hidden = !AR || i < 0;
+  if (el.hidden) return;
+  const m = M[i].m, y = m.slice(0, 4);
+  el.innerHTML = `<b>${esc(t(`Documente, ${ml(m)}`, `Documents, ${ml(m)}`))}</b>${docsOf(m).map(docA).join('') || `<span class="pdf na">${esc(t('încă nepublicate', 'not published yet'))}</span>`}<span class="fl">${esc(t('Alege o lună din grafic pentru comunicatul ei sau deschide ', 'Pick a month in the chart for its press release or open the '))}${AR.luni[m] ? `<a href="#arhiva-${y}">${esc(t(`arhiva din ${y}`, `${y} archive`))}</a>` : `<a href="#arhiva">${esc(t('arhiva', 'archive'))}</a>`}.</span>`;
+}
+function renderArchive() {
+  const ok = !!(AR && AR.luni && Object.keys(AR.luni).length);
+  avail('arhiva', ok);
+  if (!ok) return;
+  const ks = Object.keys(AR.luni).sort(), yrs = [...new Set(ks.map(k => +k.slice(0, 4)))].reverse(), cnt = k => ks.filter(m => typeof AR.luni[m][k] === 'number').length;
+  if (!yrs.includes(st.ay)) st.ay = yrs[0];
+  const y = st.ay, a = cnt('ro'), x = cnt('ext'), e = cnt('en');
+  $('#h2h').textContent = t(`Arhiva comunicatelor, din ${ml(ks[0])} până în ${ml(ks[ks.length - 1])}`, `Press release archive, ${ml(ks[0])} to ${ml(ks[ks.length - 1])}`).replace(/ (\d{4})/g, '\u00a0$1');
+  $('#alead').textContent = t(`${a}${de(a)} comunicate de presă${x ? ` și ${x}${de(x)} comunicate extinse` : ''} în română, plus ${e}${de(e)} rapoarte lunare în engleză, în format PDF.`,
+    `${a} press releases${x ? ` and ${x} extended releases` : ''} in Romanian, plus ${e} monthly reports in English, as PDF files.`);
+  $('#ay-l').textContent = t('Anul', 'Year');
+  const ay = $('#ay');
+  ay.setAttribute('aria-label', t('Alege anul arhivei', 'Choose the archive year'));
+  if (ay.children.length !== yrs.length) ay.innerHTML = yrs.map(v => `<a href="#arhiva-${v}">${v}</a>`).join('');
+  for (const b of ay.children) { if (+b.textContent === y) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); }
+  const val = {}; for (const r of M) val[r.m] = r.i;
+  const cal = $('#acal');
+  cal.setAttribute('aria-label', t(`Documentele din ${y}`, `Documents of ${y}`));
+  cal.innerHTML = ks.filter(m => +m.slice(0, 4) === y).map(m => {
+    const v = val[m], w = mn(m), ds = docsOf(m);
+    return `<article class="mo" role="listitem"><h3 style="--c:${v == null ? 'var(--dk)' : heatBg((v - 50) * 2)}">${esc(w[0].toUpperCase() + w.slice(1))}<b title="${esc(t('Indicatorul de încredere', 'Confidence index'))}">${esc(f(v))}</b></h3>` +
+      (ds.some(d => d.k === 'ro') ? '' : `<span class="pdf na">${esc(t('Comunicat indisponibil', 'Release not available'))}</span>`) + ds.map(docA).join('') + '</article>';
+  }).join('');
+  $('#aleg').innerHTML = `<span>${esc(t('Indicatorul lunii:', 'Index of the month:'))}</span><span><i class="sw" style="--c:var(--blue)"></i>${esc(t('peste 50 de puncte', 'above 50'))}</span><span><i class="sw" style="--c:var(--amber)"></i>${esc(t('sub 50 de puncte', 'below 50'))}</span>`;
+  const nt = [t('Fiecare document păstrează cifrele de la data întocmirii lui. Seria de pe site include revizuirile ulterioare, de aceea unele valori pot diferi.', 'Each document keeps the figures of the day it was prepared. The series on this site includes later revisions, so some values may differ.')]
+    .concat((AR.note || []).filter(z => z.ani.includes(y)).map(z => (L === 'ro' ? z.ro : z.en)));
+  $('#anote').replaceChildren(...nt.map(z => Object.assign(document.createElement('p'), {textContent: nb(z)})));
+  const F = (AR.forecast || []).slice().sort((p, q) => (p.luna < q.luna ? 1 : -1));
+  $('#afd-w').hidden = !F.length;
+  if (!F.length) return;
+  $('#afd-t').textContent = t('Prezentările Forecast Dinner', 'Forecast Dinner slides');
+  $('#afd-l').innerHTML = `${esc(t(`Prezentările, în engleză, cu rezultatele votului din sală la ${F.length}${de(F.length)} ediții.`, `The slides with the results of the audience vote at ${F.length} editions.`))}${AV.forecast ? ` ${esc(t('Răspunsurile pe întrebări și comparația cu ce s-a întâmplat sunt în pagina ', 'The answers by question and how they compare with what happened are on the '))}<a href="#forecast">Forecast Dinner</a>${t('.', ' page.')}` : ''}`;
+  $('#afd').innerHTML = F.map(z => `<article class="mo" role="listitem"><h3>${z.luna.slice(0, 4)}<span>${esc(mn(z.luna))}</span></h3>${deckA(z, t('Prezentare', 'Slides'))}</article>`).join('');
+  $('#afd-n').textContent = t('Prezentările sunt publicate fără numărul participanților, fără datele de contact și fără câteva întrebări din afara temelor economice.', 'The slides are published without the number of participants, contact details and a few questions outside the economic topics.');
+}
+
 /* ---------- methodology & data ---------- */
 function renderMeth() {
   const h = LT.head, last = M[n - 1].m;
@@ -1198,8 +1323,11 @@ function renderMeth() {
 }
 function renderData() {
   const rows = []; const k = st.all ? n : Math.min(24, n);
-  for (let i = n - 1; i >= n - k; i--) { const r = M[i]; rows.push(`<tr><td>${esc(ms(r.m))}</td><td><b>${esc(f(r.i))}</b></td><td>${esc(f(r.di, 1, true))}</td><td>${esc(f(r.c))}</td><td>${esc(f(r.e))}</td></tr>`); }
-  $('#tdata').innerHTML = `<thead><tr><th>${esc(t('Luna', 'Month'))}</th><th>${esc(t('Indicatorul', 'Confidence'))}</th><th>${esc(t('Var. lunară', 'Change m/m'))}</th><th>${esc(t('Condiții curente', 'Current conditions'))}</th><th>${esc(t('Anticipații', 'Expectations'))}</th></tr></thead><tbody>${rows.join('')}</tbody>`;
+  const pc = m => ['ro', 'en'].map(g => { const d = docsOf(m).find(z => z.k === g); return d ? `<a href="${esc(d.url)}" target="_blank" rel="noopener" hreflang="${g}" title="PDF, ${kbs(d.kb)}" aria-label="${esc(`${g === 'ro' ? t('Comunicat de presă', 'Press release') : t('Raport lunar', 'Monthly report')}, ${ml(m)}, PDF ${lang2(g)}`)}">${g.toUpperCase()}</a>` : '<span>–</span>'; }).join('');
+  for (let i = n - 1; i >= n - k; i--) { const r = M[i]; rows.push(`<tr><td>${esc(ms(r.m))}</td><td><b>${esc(f(r.i))}</b></td><td>${esc(f(r.di, 1, true))}</td><td>${esc(f(r.c))}</td><td>${esc(f(r.e))}</td>${AR ? `<td class="pc">${pc(r.m)}</td>` : ''}</tr>`); }
+  $('#tdata').innerHTML = `<thead><tr><th>${esc(t('Luna', 'Month'))}</th><th>${esc(t('Indica\u00adtorul', 'Confi\u00addence'))}</th><th>${esc(t('Var. lunară', 'Change m/m'))}</th><th>${esc(t('Condiții curente', 'Current conditions'))}</th><th>${esc(t('Antici\u00adpații', 'Expec\u00adtations'))}</th>${AR ? '<th class="ph">PDF</th>' : ''}</tr></thead><tbody>${rows.join('')}</tbody>`;
+  $('#dnote').hidden = !AR;
+  $('#dnote').innerHTML = `${esc(t('Coloana PDF deschide comunicatul de presă în română (RO) și raportul lunar în engleză (EN). Toate documentele, pe ani, sunt în ', 'The PDF column opens the press release in Romanian (RO) and the monthly report in English (EN). All documents, by year, are in the '))}<a href="#arhiva">${esc(t('arhivă', 'archive'))}</a>.`;
   $('#all').textContent = st.all ? t('Doar ultimele 24 de luni', 'Only the last 24 months') : t(`Toate cele ${n}${de(n)} luni`, `All ${n} months`);
 }
 function csv() {
@@ -1214,7 +1342,7 @@ function csv() {
 /* ---------- wiring ---------- */
 function render() {
   if (!D) return;
-  renderTop(); drawHero(); renderAnswers(); renderExp(); renderRisks(); renderEuro(); renderOutlook(); renderForecast(); renderMeth(); renderData();
+  renderTop(); drawHero(); renderDocs(); renderAnswers(); renderExp(); renderRisks(); renderEuro(); renderOutlook(); renderForecast(); renderArchive(); renderMeth(); renderData();
 }
 function setLang(l) {
   L = l;
@@ -1235,6 +1363,10 @@ $('#hk').addEventListener('click', e => {
   if (st.hs[k] && on === 1) return;
   st.hs[k] = !st.hs[k]; renderTop(); drawHero();
 });
+/* a click, a tap or Enter on the main chart shows the documents of that month under it */
+const pick = () => { const i = FIG.fh && FIG.fh.hi; if (!AR || i == null) return; st.dm = i; drawHero(); renderDocs(); };
+$('#fh').addEventListener('click', pick);
+$('#fh').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); pick(); } });
 $('#hm').addEventListener('click', e => { const tr = e.target.closest('tr[data-q]'); if (!tr) return; st.q = +tr.dataset.q; renderHeat(); drawBal(); });
 $('#xv').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.xv = +b.dataset.v; for (const x of $('#xv').children) x.setAttribute('aria-pressed', String(x === b)); drawX(); });
 $('#xr').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.xr = b.dataset.r; for (const x of $('#xr').children) x.setAttribute('aria-pressed', String(x === b)); drawX(); });
@@ -1293,18 +1425,20 @@ const ro = new ResizeObserver(entries => {
     else if (id === 'fg') drawPath('gdp', 'fg', '#pg-l'); else if (id === 'fd') drawPath('def', 'fd', '#pd-l'); else if (id === 'dist') fitLabels(); else if (id === 'fbil') fdEnd();
   }
 });
-/* pages: #riscuri, #euro, #outlook and #forecast show separate views (wrappers v-*, so the browser does not jump); any other hash belongs to the index page */
-const IND = ['luna', 'intrebari', 'anticipatii', 'metodologie', 'date'], VW = ['riscuri', 'euro', 'outlook', 'forecast'];
+/* pages: #riscuri, #euro, #outlook, #forecast and #arhiva (or #arhiva-2019, one year) show separate views (wrappers v-*, so the browser does not jump); any other hash belongs to the index page */
+const IND = ['luna', 'intrebari', 'anticipatii', 'metodologie', 'date'], VW = ['riscuri', 'euro', 'outlook', 'forecast', 'arhiva'];
 const TT = {
   ind: ['Indicatorul de Încredere Macroeconomică', 'Macroeconomic Confidence Index'],
   riscuri: ['Riscuri · Indicatorul de Încredere Macroeconomică', 'Risks · Macroeconomic Confidence Index'],
   euro: ['Zona euro · Indicatorul de Încredere Macroeconomică', 'Euro area · Macroeconomic Confidence Index'],
   outlook: ['Outlook · Indicatorul de Încredere Macroeconomică', 'Outlook · Macroeconomic Confidence Index'],
-  forecast: ['Forecast Dinner · Indicatorul de Încredere Macroeconomică', 'Forecast Dinner · Macroeconomic Confidence Index']
+  forecast: ['Forecast Dinner · Indicatorul de Încredere Macroeconomică', 'Forecast Dinner · Macroeconomic Confidence Index'],
+  arhiva: ['Arhiva comunicatelor · Indicatorul de Încredere Macroeconomică', 'Press release archive · Macroeconomic Confidence Index']
 };
 let cv = 'ind';
 function route() {
-  const h = location.hash.slice(1), v = VW.includes(h) && AV[h] ? h : 'ind', moved = v !== cv;
+  const hs = location.hash.slice(1), yr = /^arhiva-(\d{4})$/.exec(hs), h = yr ? 'arhiva' : hs, v = VW.includes(h) && AV[h] ? h : 'ind', moved = v !== cv;
+  if (v === 'arhiva') { st.ay = yr ? +yr[1] : null; renderArchive(); }
   cv = v;
   for (const id of IND) document.getElementById(id).hidden = v !== 'ind';
   for (const id of VW) document.getElementById('v-' + id).hidden = v !== id;
@@ -1321,8 +1455,8 @@ function route() {
 window.addEventListener('hashchange', route);
 setLang(L);
 const getJ = u => fetch(u).then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
-Promise.all([getJ('data.json'), getJ('teme.json').catch(() => null)]).then(([data, tm]) => {
-  D = data; TM = tm; M = D.months; n = M.length; LT = D.latest;
+Promise.all([getJ('data.json'), getJ('teme.json').catch(() => null), getJ('arhiva.json').catch(() => null)]).then(([data, tm, ar]) => {
+  D = data; TM = tm; AR = ar && ar.luni ? ar : null; M = D.months; n = M.length; LT = D.latest;
   S = {i: M.map(r => r.i), c: M.map(r => r.c), e: M.map(r => r.e)};
   B = Array.from({length: 15}, (_, q) => M.map(r => (r.b ? r.b[q] : null)));
   st.q = Object.keys(LT.bt).map(k => +k.slice(1) - 1).sort((a, b) => Math.abs(LT.bt['q' + (b + 1)].c) - Math.abs(LT.bt['q' + (a + 1)].c))[0];
